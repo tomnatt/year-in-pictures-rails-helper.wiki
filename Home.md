@@ -3,9 +3,7 @@
 * And add some integration testing so it is tested properly
 
 ## Next - UI bugs
-* Photographer field should be marked up properly
 * Fix hiding the extra data on initial page load (works on refresh)
-* Fix `populate_image_file` for photographers who are more than one person
 * Hide disabled photographers from everything
 
 ## To do
