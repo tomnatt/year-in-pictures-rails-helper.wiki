@@ -1,10 +1,5 @@
 ## Next - critical bug
 * Make uploading work for non-admin (sigh)
-* And add some integration testing so it is tested properly
-
-## Next - UI bugs
-* Fix hiding the extra data on initial page load (works on refresh)
-* Hide disabled photographers from everything
 
 ## To do
 
