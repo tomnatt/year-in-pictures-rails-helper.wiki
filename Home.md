@@ -1,6 +1,3 @@
-## Next - critical bug
-* Make uploading work for non-admin (sigh)
-
 ## To do
 
 ### Homepage
