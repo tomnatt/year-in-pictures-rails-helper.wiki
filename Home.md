@@ -4,7 +4,6 @@
 * Add month selector to submission pills
 
 ### Input page:
-* Images to make it clear what the input means
 * WYSIWYG helpers
 
 ### File upload and S3
