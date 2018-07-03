@@ -5,6 +5,7 @@
 
 ### Input page:
 * WYSIWYG helpers
+* Trim text boxes on save
 
 ### File upload and S3
 * Create S3 bucket
