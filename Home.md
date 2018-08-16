@@ -5,7 +5,6 @@
 
 ### Input page:
 * WYSIWYG helpers
-* Improve month guess - check for current month
 
 ### File upload and S3
 * Create S3 bucket
